@@ -32,24 +32,17 @@ To write a Python program that sorts a dictionary's:
 ## 🧪Program
 Add Code here
 ```
-def dictionairy(): 
-    
-key_value ={}    
+data = {'banana': 3, 'apple': 5, 'cherry': 2, 'date': 4}
 
-key_value[2] = 56       
-key_value[1] = 2 
-key_value[5] = 12 
-key_value[4] = 24 
-key_value[6] = 18      
-key_value[3] = 323 
-print ("Keys and Values sorted", 
-"in alphabetical order by the value") 
- 
-print(sorted(key_value.items(), key = 
-lambda kv:(kv[1], kv[0])))
+sorted_by_keys = dict(sorted(data.items())) 
+sorted_by_values = dict(sorted(data.items(), key=lambda item: item[1]))
+
+print("Original dictionary:", data) 
+print("Sorted by keys:", sorted_by_keys) 
+print("Sorted by values:", sorted_by_values)
 ```
 ## Sample Output
-![Screenshot (146)](https://github.com/user-attachments/assets/5d91e8d6-c238-48b2-90d5-9ed7f0cd8874)
+<img width="1782" height="495" alt="image" src="https://github.com/user-attachments/assets/9620d58a-aa46-4077-bbd9-b4dbdf3db498" />
 
 ## Result
-Thus,the program has been executed successfully.
+Thus To write a Python program that sorts a dictionary's: Keys in alphabetical order Values in alphabetical order Hence the code has been executed successfully.
