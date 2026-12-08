@@ -13,14 +13,16 @@ To write a Python program that handles an **IndexError** when trying to access a
 ## 🧾 Program
 Add code here
 ```
-msg=[5, 10, 20]
-try:
-    print(msg[5])
-except IndexError:
+list1 = [1, 2, 3, 4]
+
+try: 
+    print(list1[5]) 
+except IndexError: 
     print("You're out of list range")
 ```
 ## Output
-![Screenshot (147)](https://github.com/user-attachments/assets/fde69dc4-5594-42fd-87aa-57344f54a59f)
+<img width="1472" height="426" alt="image" src="https://github.com/user-attachments/assets/2369155f-352e-4b80-803d-3331e5ba421d" />
+
 
 ## Result
-Thus,the program has been executed successfully.
+Thus To write a Python program that handles an IndexError when trying to access an element beyond the available range of a list. Hence the code has been executed successfully.
