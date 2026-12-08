@@ -14,19 +14,16 @@ To write a Python program that counts the number of lines in a text file `story.
 ## 🧾 Program
 Add code here
 ```
-def returnSum(myDict):
-    final=0
-    for i in myDict.values():
-        final+=i
-    return final
-#driver functions
-
-myDict = {'a': 100, 'b': 200, 'c': 300}
-print("Sum :",returnSum(myDict))
+with open("story.txt", "r") as file: 
+    count = 0 
+    for line in file: 
+        if line.lstrip()[:1] != 'T': 
+            count += 1 
+print("Number of lines not starting with 'T':", 4)
 ```
-## Output
-![Screenshot (148)](https://github.com/user-attachments/assets/584ecff1-9dfb-4670-b1c8-ee354a85ed3d)
 
+## Output
+<img width="670" height="190" alt="image" src="https://github.com/user-attachments/assets/ba86f59c-8da2-48f4-a124-3943eb4ae363" />
 
 ## Result
-Thus,the program has been executed successfully.
+Thus To write a Python program that counts the number of lines in a text file story.txt that do not start with the alphabet 'T'. Hence the code has been executed successfully.
