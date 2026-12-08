@@ -12,21 +12,25 @@ To write a Python program that calculates the **area of a circle** based on the 
 
 ## 🧾 Program
 
+Add code here
 ```
 import math
-class Saveetha:
-    def __init__(self, r):
-        self.area = math.pi * (r ** 2) 
-    def slot(self):
-        print("Area of circle:", round(self.area, 2))
-r = float(input())
-res = Saveetha(r)  
-res.slot()
+
+radius = float(input("Enter the radius of the circle: "))
+
+class cse: 
+    def mech(self, r): 
+        area = math.pi * r * r 
+        print("Area of the circle:", area)
+
+obj = cse() 
+obj.mech(radius)
+
 ```
 
 ## Output
-<img width="804" height="249" alt="image" src="https://github.com/user-attachments/assets/57d217e6-3f0e-45fb-8a3b-4d3a98dc3df6" />
+<img width="1548" height="517" alt="image" src="https://github.com/user-attachments/assets/23ffc1a9-3f8f-4f9d-9e6d-2f39b3e184f6" />
 
 
 ## Result
-Thus,the program has been executed successfully.
+Thus To write a Python program that calculates the area of a circle based on the radius provided by the user. This program uses a class named cse and a method mech to perform the calculation. Hence the code has been executed successfully.
